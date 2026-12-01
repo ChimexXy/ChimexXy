@@ -1,117 +1,48 @@
-<div align="center">
-  <img src="./banner.svg" width="100%" alt="Zahnoun Mouad" />
-</div>
+<a href="https://chimex-portfolio01.vercel.app/"><img src="./assets/header.svg" width="100%" alt="Mouad Zahnoun — I build software from the syscall up. Software engineering student at 1337 (42 Network), open to internships." /></a>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/zahnoun-mouad-233966380/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:moadzahnoun37@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=ChimexXy&style=for-the-badge&color=00f0ff" />
-</div>
+<p align="center">
+  <a href="https://chimex-portfolio01.vercel.app/"><img src="https://img.shields.io/badge/portfolio-chimex--portfolio01.vercel.app-d4ff4f?style=for-the-badge&labelColor=0a0b0d" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/zahnoun-mouad-233966380/"><img src="https://img.shields.io/badge/linkedin-zahnoun--mouad-ece9e2?style=for-the-badge&labelColor=0a0b0d&logo=linkedin&logoColor=ece9e2" alt="LinkedIn" /></a>
+  <a href="mailto:moadzahnoun37@gmail.com"><img src="https://img.shields.io/badge/email-moadzahnoun37-ece9e2?style=for-the-badge&labelColor=0a0b0d&logo=gmail&logoColor=ece9e2" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ChimexXy&style=for-the-badge&color=0a0b0d&label=views" alt="Profile views" />
+</p>
 
----
+<br />
 
-## About Me
+<img src="./assets/section-work.svg" width="100%" alt="01 / Selected work — Projects that show how I think." />
 
-I'm a **Software Engineering student** at [1337 (42 Network)](https://1337.ma) in Tetouan, Morocco — a peer-to-peer, project-based coding school with no teachers and no classes, where you learn by building real systems from scratch.
+<a href="https://github.com/ChimexXy/WEB_SRV_42"><img src="./assets/project-webserv.svg" width="100%" alt="Webserv — an HTTP/1.1 server written from scratch in C++98" /></a>
+<a href="https://github.com/ChimexXy/MINI_SHELL_42"><img src="./assets/project-minishell.svg" width="100%" alt="Minishell — a bash-like shell in C" /></a>
+<a href="https://github.com/ChimexXy/INCEPTION_42"><img src="./assets/project-inception.svg" width="100%" alt="Inception — NGINX, WordPress and MariaDB in hand-built Docker containers" /></a>
 
-I specialize in **low-level systems programming**, **networking**, and **backend development**. I'm passionate about writing efficient, clean code and understanding how things work under the hood.
+<p align="center">
+  <a href="./PROJECTS.md"><img src="https://img.shields.io/badge/→_see_every_project-cub3D_·_philosophers_·_archive_·_journey-d4ff4f?style=for-the-badge&labelColor=0a0b0d" alt="See every project" /></a>
+</p>
 
-**Currently seeking:** Software Engineering Internship / Junior Developer Position
+<br />
 
----
+<img src="./assets/section-stack.svg" width="100%" alt="02 / Stack — Tools I reach for, down to the metal." />
+<img src="./assets/stack.svg" width="100%" alt="Systems: C, C++98, POSIX, threads, Make, GDB/Valgrind · Backend: Go, Python, HTTP/1.1, sockets, CGI, Bash · Infra: Docker, Compose, NGINX, Linux, MariaDB, Git · Web: TypeScript, JavaScript, HTML, CSS, Shopify" />
 
-## Tech Stack
+<br />
 
-<div align="center">
+<img src="./assets/freelance.svg" width="100%" alt="Freelance — websites for 6 local brands: Twins Fragrance, Choco Diamand, Pellmaro, Digital Product Store, Store Website, Shopify theme work" />
 
-| Category | Technologies |
-|----------|-------------|
-| **Systems & Low-level** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| **Backend & Scripting** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) |
-| **Web** | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+<br />
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-light.svg" />
+  <img width="100%" alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-dark.svg" />
+</picture>
 
----
+<br />
 
-## Featured Projects
+<a href="mailto:moadzahnoun37@gmail.com?subject=Opportunity%20for%20Mouad"><img src="./assets/contact.svg" width="100%" alt="Hiring an intern or junior who frees what he mallocs? Email moadzahnoun37@gmail.com" /></a>
 
-### Networking & Backend
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**WEB_SRV_42**](https://github.com/ChimexXy/WEB_SRV_42) | Non-blocking HTTP/1.1 server handling GET/POST/DELETE, CGI execution, virtual hosts, and custom config parsing | `C++98` |
-| [**MINI_TALK_42**](https://github.com/ChimexXy/MINI_TALK_42) | Client-server communication using UNIX signals (SIGUSR1/SIGUSR2) with bitwise data transfer | `C` |
-
-### Systems Programming
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**MINI_SHELL_42**](https://github.com/ChimexXy/MINI_SHELL_42) | Bash-like shell — pipes, redirections, heredoc, env expansion, signal handling, builtins | `C` |
-| [**PUSH_SWAP_42**](https://github.com/ChimexXy/PUSH_SWAP_42) | Sorting algorithm using two stacks with minimal operations — optimized complexity | `C` |
-| [**PHILOSOPHERS_42**](https://github.com/ChimexXy/PHILOSOPHERS_42) | Dining philosophers — multithreading, mutexes, deadlock-free design | `C` |
-| [**GET_NEXT_LINE_42**](https://github.com/ChimexXy/GET_NEXT_LINE_42) | Function that reads from a file descriptor line by line using static variables | `C` |
-| [**LIBFT_42**](https://github.com/ChimexXy/LIBFT_42) | Custom implementation of the C standard library from scratch | `C` |
-
-### Graphics & Game Development
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**CUB_3D_MAC_42**](https://github.com/ChimexXy/CUB_3D_MAC_42) | Raycasting 3D engine (Wolfenstein-style) — rendered from scratch with textured walls and sprite rendering | `C` `miniLibX` |
-| [**SO_LONG_42**](https://github.com/ChimexXy/SO_LONG_42) | 2D top-down game with pathfinding, collectibles, and map parsing | `C` `miniLibX` |
-
-### DevOps & Infrastructure
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**INCEPTION_42**](https://github.com/ChimexXy/INCEPTION_42) | Multi-service infrastructure (NGINX + WordPress + MariaDB) in isolated Docker containers with custom Dockerfiles | `Docker` `Shell` |
-
-### Go & Scripting
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**ZONE_01_POOL**](https://github.com/ChimexXy/ZONE_01_POOL) | Collection of Go programming challenges and algorithms | `Go` |
-| [**SCRIPT_YT**](https://github.com/ChimexXy/SCRIPT_YT) | YouTube automation/scripting tool | `Python` |
-
-### C++ Modules
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**CPP_MODULES_42**](https://github.com/ChimexXy/CPP_MODULES_42) | OOP concepts in C++ — inheritance, polymorphism, templates, STL containers, exceptions | `C++` |
-
----
-
-## Contribution Graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-light.svg" />
-    <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-dark.svg" />
-  </picture>
-</div>
-
----
-
-<div align="center">
-
-### Open to Opportunities
-
-I'm actively looking for **internship** or **junior developer** roles in:
-- Backend Development (Go, C++, Python)
-- Systems Programming & Embedded
-- DevOps & Cloud Infrastructure
-- Network Engineering
-
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/zahnoun-mouad-233966380/) | [moadzahnoun37@gmail.com](mailto:moadzahnoun37@gmail.com)
-
-</div>
-
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bd00ff,100:00f0ff&height=120&section=footer" />
-</div>
+<p align="center">
+  <a href="mailto:moadzahnoun37@gmail.com"><b>Email</b></a> ·
+  <a href="https://www.linkedin.com/in/zahnoun-mouad-233966380/"><b>LinkedIn</b></a> ·
+  <a href="https://chimex-portfolio01.vercel.app/"><b>Portfolio</b></a> ·
+  <a href="./PROJECTS.md"><b>All projects</b></a>
+</p>
