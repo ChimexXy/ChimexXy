@@ -25,7 +25,9 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             dist/snake-dark.svg?palette=github-dark&color_snake=#d4ff4f&color_background=#0a0b0d&color_dots=#181b1f,#3a4716,#6b8a1f,#9fc22a,#d4ff4f
-            dist/snake-light.svg?color_snake=#0a0b0d&color_dots=#ebedf0,#e4f5a8,#c5e86a,#9fc22a,#5a6e1c
+
+      - name: Wrap snake in portfolio card
+        run: python3 scripts/snake_card.py dist/snake-dark.svg dist/snake-card.svg
 
       - name: Push to output branch
         run: |

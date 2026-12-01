@@ -30,11 +30,7 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-light.svg" />
-  <img width="100%" alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-dark.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/ChimexXy/ChimexXy/output/snake-card.svg" width="100%" alt="03 / Activity: shipping code, every day. Contribution graph eaten by a snake." />
 
 <br />
 
