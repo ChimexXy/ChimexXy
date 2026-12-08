@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mouad Zahnoun — CV (Pentest)</title>
+<style>
+  @page { size: A4; margin: 7mm 7.5mm 6mm 7.5mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "DejaVu Sans", sans-serif; font-size: 7.7pt; line-height: 1.3; color: #222; }
+  .teal { color: #13806e; }
+  h1 { font-size: 20pt; line-height: 1.1; color: #141b2d; font-weight: bold; }
+  .role { font-size: 8.6pt; font-weight: bold; letter-spacing: .1em; color: #13806e; margin-top: 4px; }
+  .contact { color: #555; font-size: 7.6pt; margin-top: 4px; line-height: 1.5; }
+  .head { border-bottom: 1px solid #222; padding-bottom: 4px; margin-bottom: 6px; }
+  h2 { font-size: 8.2pt; letter-spacing: .14em; color: #13806e; border-bottom: 1px solid #d8dde3;
+       padding-bottom: 2px; margin: 6px 0 4px; }
+  p.sum { text-align: justify; }
+  table.skills { border-collapse: collapse; width: 100%; }
+  table.skills td { vertical-align: top; padding: 0 0 2px; }
+  table.skills td:first-child { width: 20.5%; font-weight: bold; color: #141b2d; }
+  .entry { margin-bottom: 3px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .title { font-weight: bold; color: #141b2d; }
+  .when { padding-right: 2px; font-style: italic; color: #777; font-size: 7.4pt; }
+  .sub { color: #13806e; font-size: 7.4pt; }
+  ul { list-style: none; }
+  li { position: relative; padding-left: 11px; }
+  li::before { content: "◆"; position: absolute; left: 1px; top: 0; font-size: 5.4pt; line-height: 2.1; color: #141b2d; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <h1>Mouad Zahnoun</h1>
+  <div class="role">JUNIOR PENETRATION TESTER · SECURITY-MINDED FULL-STACK DEVELOPER</div>
+  <div class="contact">
+    Tétouan, Morocco &nbsp;·&nbsp; Open to Remote (Worldwide) &nbsp;·&nbsp; moadzahnoun37@gmail.com &nbsp;·&nbsp; +212 624 610 100<br>
+    linkedin.com/in/zahnoun-mouad &nbsp;·&nbsp; github.com/ChimexXy &nbsp;·&nbsp; chimex-tech.me
+  </div>
+</div>
+
+<h2>SUMMARY</h2>
+<p class="sum">Junior penetration tester with a developer's background: I build web applications for clients, so I know how they are put together and where they tend to break. Hands-on work includes reproducing WordPress REST API vulnerability chains (SSRF to RCE) in a lab, building a wireless auditing lab for WPA2, evil-twin and WPA-Enterprise attacks, and writing OSINT tooling in Python. Strong low-level foundation from the 1337 Medtech (42 Network) curriculum, including C/C++, Unix internals, networking and a from-scratch HTTP/1.1 server. Looking for a pentesting or offensive security role; works in English, French and Arabic.</p>
+
+<h2>SECURITY SKILLS</h2>
+<table class="skills">
+  <tr><td>Web Security</td><td>SSRF, RCE chaining, WordPress REST API attack surface, HTTP/1.1 internals (parsing, chunked encoding, uploads, CGI, sessions), auth and API logic of modern stacks</td></tr>
+  <tr><td>Wireless</td><td>airgeddon, aircrack-ng suite, hostapd-mana, hostapd-wpe, asleap: WPA2 handshake, evil-twin / rogue AP, WPA-Enterprise credential capture</td></tr>
+  <tr><td>Client-Side</td><td>BeEF (Browser Exploitation Framework), built and run from source</td></tr>
+  <tr><td>OSINT &amp; Threat Intel</td><td>Python web scraping and crawling, image metadata / EXIF analysis, MISP (deployment, usage, documentation)</td></tr>
+  <tr><td>Systems &amp; Network</td><td>Linux (Ubuntu, Debian, Kali repositories and tooling), Bash, POSIX sockets, processes and signals, TCP/HTTP, TLS on Nginx, Docker networking and isolation, UFW, SSH and sudo hardening</td></tr>
+  <tr><td>Scripting &amp; Code</td><td>Python, Bash, C, C++, TypeScript / JavaScript, SQL</td></tr>
+  <tr><td>Dev Stack</td><td>Next.js, React, Node.js, FastAPI, WebSockets, PostgreSQL, Redis, Docker Compose, Nginx, GitHub Actions</td></tr>
+</table>
+
+<h2>SECURITY RESEARCH &amp; EXPERIENCE</h2>
+<div class="entry">
+  <div class="row"><span class="title">Cybersecurity Contributor — Independent</span><span class="when">2026</span></div>
+  <div class="sub">Offensive research, lab work, tooling and security documentation</div>
+  <ul>
+    <li>Reproduced WordPress REST API vulnerability chains (SSRF leading to RCE) in an isolated lab and documented each step so the research is repeatable.</li>
+    <li>Built a working wireless auditing lab on Ubuntu with airgeddon; pulled missing tools (hostapd-mana, hostapd-wpe, asleap) from Kali repositories to cover WPA2, evil-twin and WPA-Enterprise attack workflows.</li>
+    <li>Built and ran BeEF from source to study client-side / browser exploitation scenarios.</li>
+    <li>Wrote a step-by-step Android rooting guide using Magisk, the usual base setup for mobile application testing.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Founder &amp; Full-Stack Developer — Chimex Studio</span><span class="when">2025 – Present</span></div>
+  <div class="sub">chimex-tech.me — Independent digital product studio</div>
+  <ul>
+    <li>Design, build and deploy client web applications end to end (Next.js, FastAPI, Docker, Nginx), giving first-hand knowledge of the auth flows, APIs and deployment configs I now test.</li>
+    <li>Shipped a 3D product pitch site for a fragrance brand with Next.js and React Three Fiber, including mobile-optimized real-time rendering.</li>
+    <li>Handle discovery, delivery and ongoing client communication in Darija, French and English.</li>
+  </ul>
+</div>
+
+<h2>SELECTED PROJECTS</h2>
+<!--FT_TRANSCENDENCE-->
+<div class="entry">
+  <div class="row"><span class="title">Arachnida — OSINT Tooling (42 Cybersecurity Piscine)</span><span class="when">Solo</span></div>
+  <div class="sub">Python · web crawling · metadata / EXIF extraction</div>
+  <ul>
+    <li>Built a recursive web spider that collects images from a target site and a companion tool that extracts and displays their metadata (EXIF), two core OSINT reconnaissance techniques.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Webserv — HTTP/1.1 Server in C++</span><span class="when">Team of 4 · 2025</span></div>
+  <div class="sub">C++ · POSIX sockets · CGI · HTTP protocol</div>
+  <ul>
+    <li>Owned the HTTP layer: request parsing, response building, chunked transfer, file uploads and session management. This gives a byte-level view of the parsing edge cases behind many web vulnerabilities.</li>
+    <li>Nginx-inspired configuration parser; tested against real browsers under concurrent load.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Inception — Hardened Multi-Container Infrastructure</span><span class="when">Solo · 2024</span></div>
+  <div class="sub">Docker · Docker Compose · Nginx · TLS · WordPress · MariaDB</div>
+  <ul>
+    <li>Built a production-style stack from scratch: TLS-only Nginx entrypoint, PHP-FPM WordPress and MariaDB, each in its own container on an isolated Docker network with persistent volumes.</li>
+    <li>Custom Dockerfiles for every service (no prebuilt images), so the attack surface and configuration of each component are fully understood.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Born2beRoot — Hardened Linux Server</span><span class="when">Solo · 2024</span></div>
+  <div class="sub">Debian · LVM · LUKS · UFW · SSH · sudo · AppArmor · cron</div>
+  <ul>
+    <li>Built a Debian server from scratch on LUKS-encrypted LVM with AppArmor; hardened access with SSH on a non-default port (no root login), a UFW default-deny firewall, a strict PAM password policy and a sudo policy that logs every command and requires a TTY.</li>
+    <li>Wrote a cron-driven Bash monitoring script reporting CPU, memory, disk, LVM, active connections and sudo usage.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span class="title">Minishell — Unix Shell in C</span><span class="when">Team of 2 · 2024</span></div>
+  <div class="sub">C · POSIX · fork/execve · signals · pipes</div>
+  <ul>
+    <li>Reimplemented a bash-like shell (parsing, pipelines, redirections, environment variables, builtins, signal handling), building a solid understanding of Linux process and environment internals.</li>
+  </ul>
+</div>
+
+<h2>EDUCATION</h2>
+<div class="entry">
+  <div class="row"><span class="title">1337 Medtech (42 Network)</span><span class="when">2024 – Present</span></div>
+  <div class="sub">Software Engineering — peer-to-peer, project-based curriculum</div>
+  <ul>
+    <li>Completed the Cybersecurity Piscine; deep coverage of systems programming (C, C++), Unix, networking and modern web stacks.</li>
+  </ul>
+</div>
+
+<h2>LANGUAGES</h2>
+<p><b>Arabic</b> — Native &nbsp;·&nbsp; <b>French</b> — B2 (Upper-Intermediate) &nbsp;·&nbsp; <b>English</b> — B2 (Upper-Intermediate)</p>
+
+</body>
+</html>
